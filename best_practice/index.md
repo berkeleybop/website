@@ -114,12 +114,12 @@ If there is anything you don't understand, **ask on slack**!
 - Orgs
     - define a standard topic (see above)
     - include a .github
-    - examplar: [github.com/linkml](https://github.com/linkml)
+    - exemplar: [github.com/linkml](https://github.com/linkml)
     - pin repos
 - make sure all relevant artefacts are checked in
     - use `git status` and `.gitignore`
     - in general avoid checking in derived products (but see below)
-    - avoid checking in .xslx files (use TSVs; or consider cogs instead)
+    - avoid checking in .xlsx files (use TSVs; or consider cogs instead)
 - versioning
     - do not check in files with version numbers e.g. `foo.v1.txt` into GitHub - git does versioning for you
     - use the GitHub release mechanism
@@ -130,7 +130,7 @@ If there is anything you don't understand, **ask on slack**!
     - keep README in sync
     - avoid using spaces in filenames
     - always use standard suffixes (e.g. .tsv, .txt, .md)
-    - kabob-case-is-a-good-default.txt. See [filenames](https://developers.google.com/style/filenames) in google developer guide
+    - kebab-case-is-a-good-default.txt. See [filenames](https://developers.google.com/style/filenames) in google developer guide
     - Don't rename files and commit - use "git mv" instead, so that the history of the file is preserved
 - use topics and "star" relevant repos
     - https://github.com/topics/linkml
@@ -140,7 +140,7 @@ If there is anything you don't understand, **ask on slack**!
     - always star your own repos
     - star your colleagues and collaborator's repos
 - tips
-    - the `gh` [github cli client](https://github.com/cli/cli) is very useful, e.g. `gh pr Software`:
+    - the `gh` [github cli client](https://github.com/cli/cli) is very useful, e.g. `gh pr checkout`
     - Nico recommends gh Desktop
 
 ### Code-centric Repos
@@ -211,10 +211,10 @@ If there is anything you don't understand, **ask on slack**!
    - integrate these with unit tests
 - also include counter-examples
    - data deliberately designed to fail validation
-   - check validation correctly identifiers these in github actions
+   - check validation correctly identifies these in github actions
 - [enable zenodo syncing](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
 - For repos that have data:
-   - consider a dashboard (see [semantic dashbaord patterns](https://docs.google.com/document/d/1ld73pVz_BIH22jRBZuV0RVDeSiuGyQpD1u_F9Yv9gg0/edit#))
+   - consider a dashboard (see [semantic dashboard patterns](https://docs.google.com/document/d/1ld73pVz_BIH22jRBZuV0RVDeSiuGyQpD1u_F9Yv9gg0/edit#))
 
 ### Ontology-centric Repos
 
@@ -307,7 +307,7 @@ If there is anything you don't understand, **ask on slack**!
 * Essentials
   * [Git configuration](https://www.jcchouinard.com/install-git-in-vscode/)
     * Set username: `git config --global user.name "YOUR_USERNAME"`
-    * Set password: `git config --global user.email "YOUR_EMAIL@EXAMPLE.COM"`
+    * Set email: `git config --global user.email "YOUR_EMAIL@EXAMPLE.COM"`
   * Workspace setup
     * Make sure you have correctly [selected the Python interpreter](https://code.visualstudio.com/docs/python/environments)
   * Save workspace in order to open a specific view of the project directory
@@ -358,7 +358,7 @@ If there is anything you don't understand, **ask on slack**!
 - Google Analytics
    - Example GA 4 conversion and walkthrough info at https://github.com/berkeleybop/bbops/issues/28#issuecomment-1712154894
 - avoid manually authoring anything that can be derived from metadata
-   - examplars: obofoundry.github.io, this site
+   - exemplars: obofoundry.github.io, this site
 - use CC-BY 4.0 or the CC0 public domain declaration
 - Examplars:
    - [LinkML splash page](https://linkml.io/)
@@ -526,7 +526,7 @@ If there is anything you don't understand, **ask on slack**!
    - Do not construct URL strings yourself - use `params` instead
    - for non-trivial tasks consider building a reusable client library
    - use a client library if it already exists!
-   - examplars: OAK bioportal implementation
+   - exemplars: OAK bioportal implementation
    - when querying a sparql endpoint
       - sparqlfun > sparqlwrapper > requests > curl
       - if constructing sparql is necessary
@@ -778,7 +778,7 @@ If there is anything you don't understand, **ask on slack**!
    - Use the [prefixcommons curie util library](https://github.com/prefixcommons)
    - Read the identifiers guides closely, even for projects you are not on
       - [Translator SRI/biolink identifiers](https://biolink.github.io/biolink-model/#identifiers)
-      - [Identifiers in NMDC](https://microbiomedata.github.io/nmdc-metadata/identifiers/)
+      - [Identifiers in NMDC](https://microbiomedata.github.io/nmdc-schema/identifiers/)
       - [Identifiers in GO](http://wiki.geneontology.org/index.php/Identifiers)
 
 - Genomics
@@ -825,7 +825,7 @@ If there is anything you don't understand, **ask on slack**!
 - Take the [OBO Academy training](https://oboacademy.github.io/obook/)
   - work on the components on your own
   - attend the Monarch tutorials
-- use the ontologies we work on as examplars
+- use the ontologies we work on as exemplars
    - GO
    - Uberon
    - Mondo
@@ -843,7 +843,7 @@ If there is anything you don't understand, **ask on slack**!
       - See [documentation on uberon synonyms](https://github.com/obophenotype/uberon/wiki/Using-uberon-for-text-mining), this is an exemplar for us
    - Programmatic generation
       - linkml-owl
-      - [dosdp](https://github.com/INCATools/dead_simple_owl_design_patterns]) OR robot template
+      - [dosdp](https://github.com/INCATools/dead_simple_owl_design_patterns) OR robot template
       - always use the more appropriate tool for the job
 - include comprehensive definitions clear to biologists
    - [read definitions guide](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/)
@@ -854,7 +854,7 @@ If there is anything you don't understand, **ask on slack**!
    - write clear operational definitions
    - document your design patterns
       - Watch [design pattern presentation](https://douroucouli.wordpress.com/2020/11/02/aligning-design-patterns-across-multiple-ontologies-in-the-life-sciences/)
-      - [DOSDP repo](https://github.com/INCATools/dead_simple_owl_design_patterns])
+      - [DOSDP repo](https://github.com/INCATools/dead_simple_owl_design_patterns)
       - Mondo is our exemplar
 - understand limitations
 - use ontologies only where appropriate
@@ -884,7 +884,7 @@ If there is anything you don't understand, **ask on slack**!
        - Encouraged: when I do A, I get result B, but I expect C
    - create issues with  concise, actionable titles
    - your problem should be reproducible as far as possible
-   - ideally contribute a a test case following idioms of appropriate repo (learn how to do this)
+   - ideally contribute a test case following idioms of appropriate repo (learn how to do this)
 - make things easier for those who follow you
    - the same questions often come up repeatedly
    - if someone answers a question for you, update the relevant guide (FAQ etc) to make it clearer for others

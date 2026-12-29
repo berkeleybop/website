@@ -38,6 +38,6 @@ Integrating phenotype ontologies across multiple species. Genome Biol. BioMed Ce
 [http://dx.doi.org/10.1186/gb-2010-11-1-r2](http://dx.doi.org/10.1186/gb-2010-11-1-r2) PMCID: PMC2847714
 
 ### See also
-- [HPO: Human Phenotype Ontology](https://hpo.jax.org/app/)
+- [HPO: Human Phenotype Ontology](https://hpo.jax.org/)
 - [Planteome plant phenotype ontologies](https://planteome.org/node/1)
 - [PATO: Phenotype and Type Ontology](https://obofoundry.org/ontology/pato.html): an ontology of phenotypic qualities (properties, attributes or characteristics)

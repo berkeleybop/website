@@ -8,7 +8,7 @@ source: https://github.com/geneontology/paint
 docs: http://wiki.geneontology.org/index.php/PAINT_User_Guide
 ---
 
-PAINT is a Java software application for supporting inference of ancestral as well as present-day characters (represented by ontology terms) in the context of a phylogenetic tree. PAINT is currently being used in the GO Reference Genome Annotation Project to support inference of GO function terms (molecular function, cellular component and biological process) by homology.
+PAINT is a Java software application for supporting inference of ancestral as well as present-day characters (represented by ontology terms) in the context of a phylogenetic tree. PAINT was used in the GO Reference Genome Annotation Project to support inference of GO function terms (molecular function, cellular component and biological process) by homology.
 
 ##  Principles underlying PAINT
 

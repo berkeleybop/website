@@ -11,5 +11,5 @@ orcid:
 linkedin: https://www.linkedin.com/in/lpalbou
 twitter: https://twitter.com/lpalbou
 ---
-I am a computer scientist with a primary appointment at the University of Southern California and an affiliate position at LBNL.
-I focus mostly on the Gene Ontology project.
+I am a computer scientist. While at BBOP, I had a primary appointment at the University of Southern California and an affiliate position at LBNL.
+I focused mostly on the Gene Ontology project.

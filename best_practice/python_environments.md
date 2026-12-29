@@ -287,6 +287,6 @@ To fully migrate, you may want to:
 ## Further Reading
 
 * [uv Documentation](https://docs.astral.sh/uv/)
-* [uv Python Discovery](https://docs.astral.sh/uv/guides/python/)
-* [uv Configuration](https://docs.astral.sh/uv/configuration/)
+* [uv Python Discovery](https://docs.astral.sh/uv/guides/install-python/)
+* [uv Configuration](https://docs.astral.sh/uv/concepts/configuration-files/)
 * [Migrating to uv](https://docs.astral.sh/uv/guides/migration/)

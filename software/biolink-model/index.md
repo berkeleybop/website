@@ -4,7 +4,7 @@ title: Biolink Model
 active: yes
 description: "A high-level data model of biological entities and their associations, for standardizing knowledge graphs."
 homepage: https://biolink.github.io/biolink-model/
-source: https://github.com/biolink-model
+source: https://github.com/biolink/biolink-model
 logo: https://avatars1.githubusercontent.com/u/25489141?s=200&v=4
 ---
 
@@ -14,7 +14,7 @@ individuals, substances, etc) and their associations.
 The model itself is designed as a way of standardizing types and relational structures in knowledge graphs (KGs), 
 where the KG may be either a property graph or RDF triple store.
 
-Biolink Model is authored and developed with the [BiolinkML](https://github.com/biolink/biolinkml) framework.
+Biolink Model is authored and developed with the [LinkML](/project/linkml/) framework.
 
 The schema is expressed as a YAML, which is translated to,
 - Individual pages for each class in the model, e.g [biolink:Gene](https://w3id.org/biolink/vocab/Gene)

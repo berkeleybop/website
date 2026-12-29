@@ -10,9 +10,9 @@ documentation: https://incatools.github.io/ontology-access-kit/
 
 OAK is a Python library for executing common ontology operations over a variety of backends.
 
-It provides a collection of [interfaces](https://incatools.github.io/ontology-access-kit/interfaces/index.html) for various ontology operations, including:
+It provides a collection of [interfaces](https://incatools.github.io/ontology-access-kit/packages/interfaces/index.html) for various ontology operations, including:
 
- - [look up basic features](https://incatools.github.io/ontology-access-kit/interfaces/basic.html) of an ontology element, such as its label, definition, relationships, or aliases
+ - [look up basic features](https://incatools.github.io/ontology-access-kit/packages/interfaces/basic.html) of an ontology element, such as its label, definition, relationships, or aliases
  - search an ontology for a term
  - validate an ontology
  - modify or delete terms

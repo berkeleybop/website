@@ -24,6 +24,6 @@ Smedley, D., Oellrich, A., Köhler, S., Ruef, B., Westerfield, M., Robinson, P.,
 
 Chen, C.-K., Mungall, C. J., Gkoutos, G. V, Doelken, S. C., Köhler, S., Ruef, B. J., … Smedley, D. (2012). MouseFinder: Candidate disease genes from mouse phenotype data. Human Mutation, 33(5), 858–66. http://doi.org/10.1002/humu.22051
 
-Manda, P., Mungall, C., Balhoff, J., Lapp, H., & Vision, T. (2015). Investigating the importance of anatomical homology for cross-species phenotype comparisons using semantic similarity. bioRxiv. Cold Spring Harbor Labs Journals. Retrieved from http://www.biorxiv.org/content/early/2015/10/05/028449.abstract
+Manda, P., Mungall, C., Balhoff, J., Lapp, H., & Vision, T. (2015). Investigating the importance of anatomical homology for cross-species phenotype comparisons using semantic similarity. Biocomputing 2016, 132–143. https://doi.org/10.1142/9789814749411_0013
 
 

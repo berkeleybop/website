@@ -15,5 +15,5 @@ docs:
 
 ## Prefix Commons
 
- * http://prefixcommons.org
+ * https://github.com/prefixcommons
 
