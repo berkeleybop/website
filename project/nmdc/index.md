@@ -10,7 +10,7 @@ github: https://github.com/microbiomedata
 source: https://github.com/microbiomedata
 travis: 
 docs:
-funding: Office of Science of the Department of Energy of the United States
+funding: Office of Science of the Department of Energy of the United States (2019-2026)
 ---
 
 *The NMDC has been incorporated into [DOE BRIDGE](/project/doe-bridge/).*
