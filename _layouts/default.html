@@ -1,63 +1,36 @@
 <!DOCTYPE html>
-<html>
-  <head>
-
-{% if site.google_analytics %}
-{% include google_analytics.html %}
-{% endif %}
-
-{% include head.html %}
-
-<script>
-  $(function () {
-      $('[data-toggle="tooltip"]').tooltip()
-  })
-</script>
-{% unless site.print == true %}
-{% if page.video == true %}
-<link href="https://vjs.zencdn.net/4.12/video-js.css" rel="stylesheet">
-<script src="https://vjs.zencdn.net/4.12/video.js"></script>
-{% endif %}
-{% endunless %}
-
-{% unless site.print == true %}
-{% if page.datatable == true %}
-<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.10.5/css/jquery.dataTables.css">
-<script type="text/javascript" charset="utf8" src="https://cdn.datatables.net/1.10.5/js/jquery.dataTables.js"></script>
-<script>
-  $(document).ready(function(){
-
-      $('table.datatable').DataTable( {
-                  paging: false,
-                  stateSave: true
-              }
-      );
-</script>
-{% endif %}
-{% endunless %}
-
-  </head>
-
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% unless page.homepage == true %}{{ page.title | strip_html }} | {% endunless %}Berkeley Bioinformatics Open-source Projects</title>
+{% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/site.css">
+{% if jekyll.environment == "production" %}{% include google_analytics.html %}{% endif %}
+</head>
 <body>
-
-   {% include topnav.html %}
-
-
-    <!-- Page Content -->
-    <div class="container">
-        <div class="col-lg-12">&nbsp;</div>
-
-
-{% include sidebar.html %}
-
-            <!-- Content Column -->
-            <div class="col-md-9">
-
-                {{content}}
-            </div><!-- /.row -->
-
-    </div>    <!-- /.container -->
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    {% if page.homepage == true %}<h1 class="site-name">Berkeley Bioinformatics Open-source Projects</h1>
+    {% else %}<p class="site-name"><a href="/">Berkeley Bioinformatics Open-source Projects</a></p>{% endif %}
+    <nav aria-label="Main menu">
+      <ul>
+        {% for item in site.data.menu %}<li><a href="{{ item.url }}"{% if page.url contains item.section %} aria-current="true"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+{{ content }}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>BBOP is part of <a href="https://www.lbl.gov/">Lawrence Berkeley National Laboratory</a>.</p>
+    <p><a href="/team_contact">Contact</a> &middot; <a href="https://github.com/berkeleybop">GitHub</a> &middot; <a href="https://github.com/{{ site.github_editme_path }}/{{ page.path }}">Edit this page</a></p>
+  </div>
+</footer>
 </body>
-
 </html>

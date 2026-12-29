@@ -1,7 +1,8 @@
 ---
 layout: software
 title: Biolink API
-active: yes
+active: no
+description: "A lightweight data access layer for biological entities and the associations between them."
 source: https://github.com/biolink/biolink-api
 logo: https://avatars1.githubusercontent.com/u/25489141?s=200&v=4
 ---

@@ -1,7 +1,7 @@
 ---
 layout: software
 title: OwlSim
-active: yes
+active: no
 homepage: 
 source: https://github.com/monarch-initiative/owlsim-v3
 logo: https://github.com/berkeleybop/berkeleybop.github.io/blob/master/software/owlsim/Owlsim-logo%20-%201.jpeg?raw=true

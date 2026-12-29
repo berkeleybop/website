@@ -1,7 +1,8 @@
 ---
 layout: software
 title: NEAT
-active: yes
+active: no
+description: "A pipeline for graph embeddings, link prediction, and label expansion."
 homepage: https://github.com/Knowledge-Graph-Hub/neat-ml
 source: https://github.com/Knowledge-Graph-Hub/neat-ml
 documentation: https://github.com/Knowledge-Graph-Hub/neat-ml

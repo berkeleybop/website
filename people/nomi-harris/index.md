@@ -2,7 +2,7 @@
 layout: people
 title: Nomi Harris
 active: yes
-position: BBOP Program Manager 
+position: Program Manager
 background: MS Computer Science, MIT
 email: nlharris
 image: n-blue-sweater-jan2021.jpeg

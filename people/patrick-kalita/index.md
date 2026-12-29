@@ -10,4 +10,4 @@ linkedin:
 github: https://github.com/pkalita-lbl
 scholar: 
 ---
-I joined BBOP as a software developer in March 2022. My educational background is in electrical engineering, but most of my career has been in database and web development for biological and environmental informatics applications. At BBOP I work on the [NMDC](/project/nmdc/) and [Phenomics First](/project/phenomics-first/) projects.
+I joined BBOP as a software developer in March 2022. My educational background is in electrical engineering, but most of my career has been in database and web development for biological and environmental informatics applications. At BBOP I work on the [DOE BRIDGE](/project/doe-bridge/) and [Gene Ontology](/project/gene-ontology/) projects.

@@ -1,0 +1,19 @@
+{%- comment -%} People sorted by last name (last word of the page title), with include.first at the front. include.active picks current members (true) or alumni (false). {%- endcomment -%}
+{%- capture keys -%}
+{%- for p in site.pages -%}{%- if p.layout == "people" and p.active == include.active and p.title != "TITLE" -%}
+{%- if p.url == include.first %}0{% endif %}{{ p.title | split: " " | last }}|{{ p.url }};
+{%- endif -%}{%- endfor -%}
+{%- endcapture -%}
+{%- assign keys = keys | split: ";" | sort -%}
+<ul class="{% if include.active %}people{% else %}plain{% endif %}">
+{%- for key in keys -%}
+{%- assign u = key | split: "|" | last -%}
+{%- for p in site.pages -%}{%- if p.url == u -%}
+{%- if include.active -%}
+<li><img src="{{ p.url }}{{ p.image }}" alt=""><div><a href="{{ p.url }}">{{ p.title }}</a>{% if p.url == include.first %} (PI){% endif %} <span class="muted">{{ p.position }}</span></div></li>
+{%- else -%}
+<li><a href="{{ p.url }}">{{ p.title }}</a><span class="muted">, {{ p.position }}{% if p.status %} ({{ p.status }}){% endif %}</span></li>
+{%- endif -%}
+{%- endif -%}{%- endfor -%}
+{%- endfor -%}
+</ul>

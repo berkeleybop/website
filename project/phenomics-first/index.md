@@ -1,14 +1,14 @@
 ---
 layout: project
 title: Phenomics First
-active: yes
+description: "Tools to modernize how information about genetic conditions is captured, stored, and exchanged."
+active: no
 homepage: http://monarchinitiative.org
-funding: RM1 HG010860-01
+funding: NIH RM1HG010860
 github: https://github.com/monarch-initiative
 logo: https://avatars2.githubusercontent.com/u/5161984?s=200&v=4
 travis: 
 docs:
-twitter: monarchinit
 ---
 
 # A phenomics-first resource for interpretation of variants

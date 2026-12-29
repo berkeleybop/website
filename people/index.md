@@ -1,10 +1,12 @@
 ---
-title: Team
+layout: default
+title: People
 ---
 
+# People
 
-Name                                | Position      | Link
-------------------------------------|---------------|-----------------
-Chris Mungall                       | Scientist     | 
+{% include people_list.html active=true first="/people/chris-mungall/" %}
 
+## Alumni
 
+{% include people_list.html active=false %}

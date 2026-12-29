@@ -6,7 +6,6 @@ funding: NCI
 homepage: https://harmonization.datacommons.cancer.gov/
 github: https://github.com/cancerDHC
 logo: CCDH-logo-smaller.jpg
-twitter: 
 ---
 
 **Center for Cancer Data Harmonization (CCDH)**

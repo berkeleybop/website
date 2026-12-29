@@ -6,7 +6,6 @@ logo: https://pbs.twimg.com/profile_images/2841361140/872b916d04f104603a01511520
 homepage: http://gmod.org/
 github: https://github.com/GMOD/
 docs: http://gmod.org/wiki/Main_Page
-twitter: gmodproject
 ---
 
 

@@ -4,6 +4,7 @@ title: Suzanna Lewis
 active: false
 orcid: https://orcid.org/0000-0002-8343-612X
 position: Staff Scientist
+status: emerita
 background: University of Michigan
 image: SuziCSH2015.jpg
 linkedin: https://www.linkedin.com/in/suzanna-lewis

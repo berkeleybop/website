@@ -1,12 +1,11 @@
 ---
 layout: project
 title: KG-COVID-19
-active: true
+active: no
 funding: DOE LDRD (through 2021)
 homepage: https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki
 github: https://github.com/Knowledge-Graph-Hub/kg-covid-19
 logo: 
-twitter: 
 ---
 
 **KG-COVID-19: Knowledge Graph for COVID-19 Response**

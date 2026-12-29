@@ -2,12 +2,14 @@
 layout: software
 title: Mondo Disease Ontology
 active: yes
+description: "Harmonizes disease definitions from many different sources."
 homepage: https://mondo.monarchinitiative.org/
 source: https://github.com/monarch-initiative/mondo
-logo: /ontology/mondo/mondo-logo-smaller .jpeg
+logo: mondo-logo-smaller%20.jpeg
 travis: 
 docs:
 twitter: 
+funding: NIH U24HG014770
 ---
 
 The Mondo Disease Ontology (Mondo) aims to harmonize disease definitions across the world.
@@ -24,3 +26,8 @@ Mondo’s development is coordinated with the Human Phenotype Ontology (HPO), wh
 It provides mappings to other disease resources, but in contrast to other mappings between ontologies, we precisely annotate each mapping using strict semantics, so that we know when two disease names or identifiers are equivalent or one-to-one, in contrast to simply being closely related.
 
 For more details, please visit https://github.com/monarch-initiative/mondo.
+
+## Publications
+
+- Vasilevsky N, Gehrke S, Mullen K, ... Haendel M, Mungall C, Toro S. Epilepsy disease classification: a community effort to enhance the Mondo Disease Ontology. Database (Oxford). 2026:baag004. http://dx.doi.org/10.1093/database/baag004 PMID: 41697974
+- Vasilevsky NA, Toro S, Matentzoglu N, ... Harris NL, ... Moxon SAT, ... Mungall CJ, Haendel MA. Mondo: Integrating disease terminology across communities. Genetics. 2025 Oct 6;iyaf215. http://dx.doi.org/10.1093/genetics/iyaf215

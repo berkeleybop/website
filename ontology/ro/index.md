@@ -2,6 +2,7 @@
 layout: software
 title: OBO Relation Ontology (RO)
 active: yes
+description: "A collection of relations for use across ontologies."
 homepage: https://oborel.github.io/
 source: https://github.com/oborel/obo-relations/
 logo: https://obofoundry.org/images/ro_logo.png

@@ -1,9 +1,11 @@
 ---
 layout: project
 title: LAMBDA
+description: "A standard data framework for structural biology and imaging resources supported by DOE’s BER program."
 active: yes
 homepage: https://lambda-doe.org/
 funding: DOE BER
+team: [chris-mungall, harry-caufield]
 ---
 
 # LAMBDA – Lakehouse-enabled AI‑ready Multi‑modal Bioimaging Data Architecture
@@ -13,6 +15,8 @@ Research (BER) supported research initiative that aims to develop a
 **cross‑facility, standardized data framework** for all BER‑supported
 structural biology and imaging resources.
 The project seeks to integrate heterogeneous biomedical data sources into a unified “lakehouse” architecture that is ready for AI‑driven analysis.
+
+LAMBDA is associated with [DOE BRIDGE](/project/doe-bridge/), a single access point for publicly available DOE biological data.
 
 ## Goals
 

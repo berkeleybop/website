@@ -1,8 +1,8 @@
 ---
 layout: project
 title: Apollo
-active: yes
-funding: NIH R01 GM080203
+active: no
+funding: NIH R01GM080203
 homepage: http://genomearchitect.org
 ---
 

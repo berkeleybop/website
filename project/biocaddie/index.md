@@ -2,7 +2,7 @@
 layout: project
 title: BioCaddie PrefixCommons
 active: no
-funding: U24AI117966
+funding: NIH U24AI117966
 homepage: 
 source: 
 travis: 

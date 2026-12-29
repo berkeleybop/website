@@ -2,6 +2,7 @@
 layout: software
 title: ontobio
 active: yes
+description: "A Python API for working with ontologies and the associations of genes, variants, and other entities to ontology classes."
 source: https://github.com/biolink/ontobio
 docs: http://ontobio.readthedocs.org
 ---

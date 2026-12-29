@@ -1,0 +1,29 @@
+{%- comment -%}
+The newest papers in publications_selected.md (passed in as "pubs"): journal and
+conference papers first, then preprints only if there are fewer than include.count.
+Papers about BOSC are left out. Each line there reads:
+* Authors. Title. Journal and year. Link      (preprints start with "* Preprint: ")
+{%- endcomment -%}
+{%- assign lines = pubs | newline_to_br | split: "<br />" -%}
+{%- assign passes = "papers,preprints" | split: "," -%}
+{%- assign shown = 0 -%}
+<ul class="plain papers">
+{%- for pass in passes -%}
+{%- for raw in lines -%}
+{%- assign line = raw | strip -%}
+{%- assign mark = line | slice: 0, 2 -%}
+{%- assign kind = "papers" -%}
+{%- if line contains "Preprint: " %}{% assign kind = "preprints" %}{% endif -%}
+{%- if line contains "BOSC" or line contains "Bioinformatics Open Source Conference" %}{% assign kind = "skip" %}{% endif -%}
+{%- if mark == "* " and kind == pass and shown < include.count -%}
+{%- assign shown = shown | plus: 1 -%}
+{%- assign entry = line | remove_first: "* " | remove: "**" | remove_first: "Preprint: " -%}
+{%- assign halves = entry | split: " http" -%}
+{%- assign link = halves[1] | split: " " | first | prepend: "http" -%}
+{%- assign parts = halves[0] | split: ". " -%}
+{%- assign lead = parts[0] | append: ". " | append: parts[1] | append: ". " -%}
+<li><a href="{{ link }}">{{ parts[1] }}</a> <span class="muted">{{ halves[0] | remove_first: lead }}{% if kind == "preprints" %} Preprint.{% endif %}</span></li>
+{%- endif -%}
+{%- endfor -%}
+{%- endfor -%}
+</ul>

@@ -1,9 +1,11 @@
 ---
 layout: project
 title: Monarch Initiative
+description: "Integrates genotype and phenotype data across species to support precision medicine and disease modeling."
 active: yes
+team: [chris-mungall, harry-caufield, justin-reese, nomi-harris, sierra-moxon]
 homepage: http://monarchinitiative.org
-funding: R24 OD011883 
+funding: NIH U24HG014770, R24OD042574, R24OD039947 (previously R24OD011883)
 github: https://github.com/monarch-initiative
 logo: https://avatars2.githubusercontent.com/u/5161984?s=200&v=4
 travis: 
@@ -14,12 +16,19 @@ twitter: monarchinit
 The [Monarch Initiative](http://monarchinitiative.org) is a collaborative, open science effort that aims to semantically integrate genotype-phenotype data from many species and sources in order to support precision medicine, disease modeling, and mechanistic exploration. Our integrated knowledge graph, analytic tools, and web services enable diverse users to explore relationships between phenotypes and genotypes across species.
 Monarch encompasses multiple components: interface, data, ontologies and other standards, software and algorithms. These are listed, with links, on [this page](https://monarchinitiative.org/about).
 
+## Current projects within Monarch
+
+ * [DisMech](/project/dismech/): a curated knowledge base of disease mechanisms, with evidence from the literature.
+ * [PhenomicsAI](/project/phenomics-ai/): an explainable AI platform to make animal research more rigorous, reproducible, and relevant to human disease.
+ * [Mondo](https://mondo.monarchinitiative.org/): a community knowledgebase of computable disease definitions. A new NIH grant for this work began in August 2026 ([grant description](https://reporter.nih.gov/project-details/11265403)).
+ * Monarch NAMs: an AI-powered resource for organizing and comparing New Approach Methodologies (NAMs), such as human cell and tissue models, organ-on-a-chip systems, and computational tools. This project also began in August 2026 ([grant description](https://reporter.nih.gov/project-details/11421760)).
+
 ## Ontologies created or maintained by Monarch
 
  * [Human Phenotype Ontology (HPO)](https://hpo.jax.org/)
  * [Mondo Disease Ontology](https://mondo.monarchinitiative.org/)
  * [Genotype Ontology (GENO)](http://obofoundry.org/ontology/geno.html)
- * [Environmental conditions, treatments and exposures ontology (ECTO)](https://github.com/EnvironmentOntology/environmental-exposure-ontology)
+ * [Environmental conditions, treatments and exposures ontology (ECTO)](/ontology/ecto/)
  * [Scientific Evidence and Provenance Information Ontology (SEPIO)](https://github.com/monarch-initiative/SEPIO-ontology)
  * [Unified phenotype ontology (uPheno)](https://github.com/obophenotype/upheno)
  * [Medical Action Ontology (MAxO)](https://github.com/monarch-initiative/MAxO)
@@ -30,6 +39,18 @@ Monarch encompasses multiple components: interface, data, ontologies and other s
 ![img](https://monarchinitiative.org/assets/architecture-BmDHYnsa.png)
 
 ## Selected References
+
+* Vasilevsky NA, Toro S, Matentzoglu N, ... Harris NL, ... Moxon SAT, ... Mungall CJ, Haendel MA. Mondo: Integrating disease terminology across communities. Genetics. 2025 Oct 6;iyaf215. http://dx.doi.org/10.1093/genetics/iyaf215
+
+* O'Neil ST, Schilder BM, Schaper K, Cox C, Korn D, Gehrke S, Mungall CJ, Haendel MA. monarchr: an R package for querying biomedical knowledge graphs. Bioinformatics. 2025;btaf549. http://dx.doi.org/10.1093/bioinformatics/btaf549
+
+* Preprint: Cortes K, Korn D, Gehrke S, Schaper K, Cox C, Golden P, Odell A, Laraway B, Krishnamurthy M, Reese J, Caufield H, Moxon S, Elias E, Mungall CJ, Haendel M. Why we need all the organisms: an exploration of the Monarch knowledge graph to aid mechanism discovery. arXiv [q-bio.QM]. 2025. http://arxiv.org/abs/2509.18050
+
+* Preprint: Korn DR, Golden P, Odell A, Cortes K, Sundar S, Schaper K, Gehrke S, Cox C, Caufield H, Reese J, Morris E, Mungall CJ, Haendel M. Koza and Koza-Hub for born-interoperable knowledge graph generation using KGX. arXiv [cs.DB]. 2025. http://arxiv.org/abs/2509.09096
+
+* Danis D, Bamshad MJ, Bridges Y, ... Mungall CJ, Munoz-Torres MC, Reese JT, ... Haendel MA, Robinson PN. A corpus of GA4GH phenopackets: Case-level phenotyping for genomic diagnostics and discovery. HGG Adv. 2024 Oct 10;6(1):100371. http://dx.doi.org/10.1016/j.xhgg.2024.100371 PMCID: PMC11564936
+
+* Preprint: O'Neil ST, Schaper K, Elsarboukh G, Reese JT, Moxon SAT, Harris NL, Munoz-Torres MC, Robinson PN, Haendel MA, Mungall CJ. Phenomics Assistant: An Interface for LLM-based Biomedical Knowledge Graph Exploration. bioRxiv. 2024. http://dx.doi.org/10.1101/2024.01.31.578275
 
 * Putman TE, Schaper K, Matentzoglu N, Rubinetti VP, Alquaddoomi FS, Cox C, Caufield JH, Elsarboukh G, Gehrke S, Hegde H, Reese JT, Braun I, Bruskiewich RM, Cappelletti L, Carbon S, Caron AR, Chan LE, Chute CG, Cortes KG, De Souza V, Fontana T, Harris NL, Hartley EL, Hurwitz E, Jacobsen JOB, Krishnamurthy M, Laraway BJ, McLaughlin JA, McMurry JA, Moxon SAT, Mullen KR, O’Neil ST, Shefchek KA, Stefancsik R, Toro S, Vasilevsky NA, Walls RL, Whetzel PL, Osumi-Sutherland D, Smedley D, Robinson PN, Mungall CJ, Haendel MA, Munoz-Torres MC. The Monarch Initiative in 2024: an analytic platform integrating phenotypes, genes and diseases across species. Nucleic Acids Res. 2023 Nov 24; [http://dx.doi.org/10.1093/nar/gkad1082](http://dx.doi.org/10.1093/nar/gkad1082) PMID: 38000386
   

@@ -6,9 +6,8 @@ homepage: http://planteome.org
 github: https://github.com/planteome
 travis: 
 docs:
-funding: NSF ISO-1340112 
+funding: NSF IOS-1340112
 logo: http://planteome.org/sites/default/files/garland_logo.PNG
-twitter: Planteome
 ---
 
 The [Planteome](http://planteome.org) project aims to provide

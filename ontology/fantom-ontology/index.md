@@ -1,7 +1,8 @@
 ---
 layout: project
 title: FANTOM Ontology
-active: yes
+active: no
+description: "An ontology of samples from the FANTOM5 project."
 homepage: http://fantom.gsc.riken.jp/
 source: https://github.com/cmungall/fantom5-ontology
 travis: 

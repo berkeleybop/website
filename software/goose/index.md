@@ -1,7 +1,7 @@
 ---
 layout: software
 title: GOOSE
-active: yes
+active: no
 homepage: http://amigo2.berkeleybop.org/goose/cgi-bin/goose
 ---
 

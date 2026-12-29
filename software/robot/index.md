@@ -2,6 +2,7 @@
 layout: software
 title: ROBOT
 active: yes
+description: "A library and command-line tool for automating ontology development tasks."
 homepage: http://robot.obolibrary.org/
 source: https://github.com/ontodev/robot/
 ---

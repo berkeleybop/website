@@ -2,6 +2,7 @@
 layout: project
 title: Unified phenotype ontology (uPheno)
 active: yes
+description: "Integrates multiple phenotype ontologies into a unified cross-species phenotype ontology."
 homepage: https://github.com/obophenotype/upheno/
 source:  https://github.com/obophenotype/upheno/
 travis: 
@@ -26,13 +27,15 @@ The [Monarch Initiative](https://monarchinitiative.org) uses uPheno to group dat
 `**` -- separately generated ontology
 
 ### Publications
-Mungall CJ, Gkoutos GV, Smith CL, Haendel MA, Lewis SE, Ashburner M.
-Integrating phenotype ontologies across multiple species. Genome Biol. BioMed Central; 2010 Jan 8;11(1):R2.
-[http://dx.doi.org/10.1186/gb-2010-11-1-r2](http://dx.doi.org/10.1186/gb-2010-11-1-r2) PMCID: PMC2847714
+Matentzoglu N, Bello S, Stefancsik R, ... Caufield H, ... Harris NL, ... Haendel MA, Mungall CJ, McLaughlin JA, Osumi-Sutherland D. The Unified Phenotype Ontology: a framework for cross-species integrative phenomics. Genetics. 2025 Mar 1;229(3):iyaf027. https://doi.org/10.1093/genetics/iyaf027 PMID: 40048704
 
 Matentzoglu N, Osumi-Sutherland D, Balhoff JP, Bello S, Bradford Y, Cardmody L, Grove C, Harris MA, Harris N, Köhler S, McMurry J, Mungall C, Munoz-Torres M, Pilgrim C, Robb S, Robinson PN, Segerdell E, Vasilevsky N, Haendel M.
 uPheno 2: Framework for standardised representation of phenotypes across species.
 2019 Apr 8. [http://dx.doi.org/10.7490/f1000research.1116540.1](http://dx.doi.org/10.7490/f1000research.1116540.1)
+
+Mungall CJ, Gkoutos GV, Smith CL, Haendel MA, Lewis SE, Ashburner M.
+Integrating phenotype ontologies across multiple species. Genome Biol. BioMed Central; 2010 Jan 8;11(1):R2.
+[http://dx.doi.org/10.1186/gb-2010-11-1-r2](http://dx.doi.org/10.1186/gb-2010-11-1-r2) PMCID: PMC2847714
 
 ### See also
 - [HPO: Human Phenotype Ontology](https://hpo.jax.org/app/)

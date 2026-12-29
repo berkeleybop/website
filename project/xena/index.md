@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "Xena Gene Set Viewer"
-active: yes
+active: no
 homepage: https://xenageneset.berkeleybop.io/xena/
 source: https://github.com/ucscXena/XenaGoWidget
 docs: https://ucsc-xena.gitbook.io/project/overview-of-features/gene-sets-about

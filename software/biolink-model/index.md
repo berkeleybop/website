@@ -2,6 +2,7 @@
 layout: software
 title: Biolink Model
 active: yes
+description: "A high-level data model of biological entities and their associations, for standardizing knowledge graphs."
 homepage: https://biolink.github.io/biolink-model/
 source: https://github.com/biolink-model
 logo: https://avatars1.githubusercontent.com/u/25489141?s=200&v=4

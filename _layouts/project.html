@@ -1,91 +1,25 @@
 ---
 layout: default
 ---
-<div class="post-header">
-   <h1 class="post-title-main">{% if page.homepage == true %} {{site.homepage_title}} {% else %}{{ page.title }}{% endif %}</h1>
+{%- assign past = "" -%}{%- if page.active == false -%}{%- if page.url contains "/software/" -%}{%- assign past = "Older software" -%}{%- elsif page.url contains "/ontology/" -%}{%- assign past = "Older ontology" -%}{%- else -%}{%- assign past = "Past project" -%}{%- endif -%}{%- endif -%}
+{%- assign docs = page.docs | default: page.documentation -%}
+<div class="page-head">
+  {% if page.logo %}<img src="{% unless page.logo contains '://' %}{{ page.url }}{% endunless %}{{ page.logo }}" alt="">{% endif %}
+  <h1>{{ page.title }}</h1>
+  {% if past != "" %}<span class="tag">{{ past }}{% if page.funded %}, {{ page.funded | replace: "-", "–" }}{% endif %}</span>{% endif %}
 </div>
-{% if page.active == false %}
-<h2>(Not currently active)</h2>
-{% endif %}
-{% if page.logo %}
-{% if page.logo contains '://' %}
-<img alt="logo" src="{{page.logo}}"/>
-{% else %}
-<img alt="logo" src="{{page.url}}{{page.logo}}"/>
-{% endif %}
-{% endif %}
-  {% if page.twitter %}
-      <iframe style="position: static; visibility: visible; width: 250px; height: 20px;" 
-              data-twttr-rendered="true" title="Twitter Follow Button" 
-              class="twitter-follow-button twitter-follow-button" 
-              src="http://platform.twitter.com/widgets/follow_button.a64cf823bcb784855b86e2970134bd2a.en.html#_=1438577078419&amp;dnt=false&amp;id=twitter-widget-0&amp;lang=en&amp;screen_name={{page.twitter}}&amp;show_count=true&amp;show_screen_name=true&amp;size=m" 
-              allowtransparency="true" scrolling="no" id="twitter-widget-0" frameborder="0">
-      </iframe>
-  {% endif %}
-<dl>
-  <dh>Homepage:</dh>
-  <dt><a href="{{ page.homepage }}">{{ page.homepage }}</a></dt>
-
-  {% if page.source %}
-  <dh>Source:</dh>
-  <dt><a href="{{ page.source }}">{{ page.source }}</a></dt>
-  {% endif %}
-
-  {% if page.github %}
-  <dh>GitHub:</dh>
-  <dt><a href="{{ page.github }}">{{ page.github }}</a></dt>
-  {% endif %}
-  
-  {% if page.docs %}
-  <dh>Docs:</dh>
-  <dt><a href="{{ page.docs }}">{{ page.docs }}</a></dt>
-  {% endif %}
-
-  {% if page.funding %}
-  <dh>Funding:</dh>
-  <dt> {{ page.funding }} </a></dt>
-  {% endif %}
-
-
-   {% if page.travis %}
-  <dt>Travis</dt>
-  <dd>
-    <a href="{{page.travis}}">
-      <img alt="Build Status" src="{{page.travis}}.svg?branch=master"/>
-    </a>
-  </dd>
-  {% endif %}
-</dl>
-  
-
-<div class="post-content">
-
-   {% if page.summary %}
-    <div class="summary">{{page.summary}}</div>
-   {% endif %}
-
-       {{content}}
-
-<div class="tags">
-    {% if page.tags != null %}
-    <b>Tags: </b>
-    {% include custom/conditions.html %}
-    {% for tag in page.tags %}
-    {% if projectTags contains tag %}
-
-    <a href="tag-{{tag}}.html" class="btn btn-info navbar-btn cursorNorm" role="button">{{page.tagName}}{{tag}}</a>
-    {% endif %}
-    {% endfor %}
-    {% endif %}
+{% if page.homepage or page.github or page.source or docs or page.twitter or page.funding or page.team or page.publication_url %}<div class="box{% if past != "" %} past{% endif %}">
+<ul class="links">
+  {% if page.homepage %}<li><a href="{{ page.homepage }}">Website</a></li>{% endif %}
+  {% if page.github %}<li><a href="{{ page.github }}">GitHub</a></li>{% endif %}
+  {% if page.source %}<li><a href="{{ page.source }}">{% if page.source contains "github.com" and page.github == nil %}GitHub{% else %}Source code{% endif %}</a></li>{% endif %}
+  {% if docs %}<li><a href="{{ docs }}">Documentation</a></li>{% endif %}
+  {% if page.publication_url %}<li><a href="{{ page.publication_url }}">Publication</a></li>{% endif %}
+  {% if page.twitter %}<li><a href="https://twitter.com/{{ page.twitter }}">Twitter</a></li>{% endif %}
+</ul>
+{% if page.funding %}<p class="facts muted">Funding: {{ page.funding }}</p>{% endif %}
+{% if page.team %}<p class="facts"><span class="muted">BBOP team:</span> {% for slug in page.team %}{% assign address = "/people/" | append: slug | append: "/" %}{% for p in site.pages %}{% if p.url == address %}<a href="{{ p.url }}">{{ p.title }}</a>{% if page.roles[slug] %} ({{ page.roles[slug] }}){% endif %}{% endif %}{% endfor %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
+</div>{% endif %}
+<div class="text">
+{{ content }}
 </div>
-
-
-{% if site.github_editme_path %}
-    <a href="https://github.com/{{site.github_editme_path}}{{page.url | replace: '.html', '.md'}}" class="btn btn-default " role="button"><i class="fa fa-github fa-lg"></i> Edit</a>
-    {% endif %}
-
-</div>
-
-{{hr_shaded}}
-
-{% include footer.html %}

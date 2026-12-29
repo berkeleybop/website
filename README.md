@@ -1,6 +1,10 @@
-# Website for bbop
+# BBOP website
 
-This should be viewed on http://berkeleybop.github.io
+The redesigned BBOP website, in progress. View it at https://berkeleybop.org/website/
+
+The current live site is https://berkeleybop.org/ (source: https://github.com/berkeleybop/berkeleybop.github.io).
+
+Every push to `main` publishes the site, using `.github/workflows/pages.yml`.
 
 This repo is only for maintainers.
 

@@ -1,7 +1,7 @@
 ---
 layout: software
 title: Chado
-active: yes
+active: no
 homepage: http://gmod.org/wiki/Chado
 source: https://github.com/GMOD/Chado
 ---

@@ -1,7 +1,8 @@
 ---
 layout: software
 title: PAINT
-active: yes
+active: no
+description: "Supports inference of gene functions in the context of a phylogenetic tree."
 homepage: 
 source: https://github.com/geneontology/paint
 docs: http://wiki.geneontology.org/index.php/PAINT_User_Guide

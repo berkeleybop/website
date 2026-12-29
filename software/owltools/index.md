@@ -2,6 +2,7 @@
 layout: software
 title: OWLTools
 active: yes
+description: "A library for working with OWL-format ontologies."
 homepage: https://github.com/owlcollab/owltools/wiki
 source: https://github.com/owlcollab/owltools
 travis: 

@@ -1,7 +1,7 @@
 ---
 layout: software
 title: BioMake
-active: yes
+active: no
 homepage: 
 source: https://github.com/evoldoers/biomake
 ---

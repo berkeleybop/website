@@ -2,6 +2,7 @@
 layout: software
 title: AmiGO
 active: yes
+description: "The official tool for searching and browsing the Gene Ontology database."
 homepage: http://amigo.geneontology.org
 source: https://github.com/geneontology/amigo
 ---

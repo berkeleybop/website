@@ -2,6 +2,7 @@
 layout: software
 title: Ontology Access Kit (OAK)
 active: yes
+description: "A Python library for common ontology operations over a variety of backends."
 homepage: https://incatools.github.io/ontology-access-kit/
 source: https://github.com/INCATools/ontology-access-kit
 documentation: https://incatools.github.io/ontology-access-kit/

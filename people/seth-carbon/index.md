@@ -2,7 +2,7 @@
 layout: people
 title: Seth Carbon
 active: yes
-position: Software Manager and Lead Architect, Gene Ontology Consortium; Advisor, ARPA-H RAPID SI/IV&V
+position: Staff Software Developer
 background: BA Mathematics, UC Santa Cruz; BA Computer Science, UC Santa Cruz
 email: sjcarbon
 image: seth.jpg

@@ -2,6 +2,7 @@
 layout: software
 title: "SSSOM: A Simple Standard for Sharing Ontology Mappings"
 active: yes
+description: "A simple standard for sharing mappings between ontologies."
 homepage: https://mapping-commons.github.io/sssom/spec/
 source: https://github.com/mapping-commons/sssom
 documentation: https://mapping-commons.github.io/sssom/spec/

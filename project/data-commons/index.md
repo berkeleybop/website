@@ -1,7 +1,7 @@
 ---
 layout: project
 title: NHLBI BioData Catalyst
-active: yes
+active: no
 logo: https://github.com/berkeleybop/berkeleybop.github.io/blob/master/project/data-commons/BioData-Catalyst-logo%20-%201.jpeg?raw=true
 homepage: https://www.nhlbidatastage.org/
 source: https://github.com/nhlbidatastage

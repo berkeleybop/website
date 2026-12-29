@@ -1,0 +1,8 @@
+# The menu at the top of every page. "section" is the start of the address of
+# the pages that belong under each entry.
+- { title: Projects, url: /project/, section: /project/ }
+- { title: Software, url: /software/, section: /software/ }
+- { title: Ontologies, url: /ontology/, section: /ontology/ }
+- { title: People, url: /people/, section: /people/ }
+- { title: Publications, url: /publications_selected, section: /publications }
+- { title: About, url: /team_contact, section: /team_contact }

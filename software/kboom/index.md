@@ -1,7 +1,8 @@
 ---
 layout: software
 title: k-BOOM
-active: yes
+active: no
+description: "Combines multiple ontologies into one coherent ontology using deductive reasoning and probabilistic inference."
 homepage: 
 source: https://github.com/monarch-initiative/kboom
 ---

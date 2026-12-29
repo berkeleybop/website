@@ -1,27 +1,27 @@
 ---
 layout: project
 title: BERIL
+description: "A collaborative AI co-scientist environment for DOE biosciences research."
 active: true
 funding: DOE BER
-homepage: 
-github: 
+team: [chris-mungall, nomi-harris, mark-a-miller, justin-reese]
+homepage: https://beril-doe.org/
+github: https://github.com/kbaseincubator/BERIL-research-observatory
 logo: 
 ---
 
-## BERIL: Integrated AI Infrastructure for Genome-to-Phenotype Research Using the BER Data Lakehouse
+[BERIL](https://beril-doe.org/), the BER Intelligence Layer, is a collaborative AI co-scientist environment built on top of the [KBase](https://www.kbase.us/) BER Data Lakehouse. It helps scientists move from research questions to reviewed, reproducible project artifacts: hypotheses, plans, notebooks, reports, reusable data products, and persistent knowledge.
 
-BERIL is a new (late 2025) project funded by the Department of Energy’s department of Biological and Environmental Research (BER).
-The BER Data Lakehouse seeks to provide consistently labeled, harmonized datasets designed for AI-driven reasoning and inference across multiple heterogeneous data sources.
-The **BER** **I**ntegrative **L**ayer will develop an extensible, self‑updating AI ecosystem 
-that leverages the BER Data Lakehouse to orchestrate specialized reasoning agents and accelerate genome‑to‑phenotype discovery.
+Unlike single-user AI tools, BERIL is designed for cumulative science: each completed project contributes memories, discoveries, pitfalls, and derived products that future scientists and agents can reuse.
 
-BERIL’s unified agentic AI infrastructure includes a Central Orchestration Agent (Generalist Agent)
-working collaboratively with multiple Specialized Agents.
-The Generalist Agent coordinates overall activities and user interaction and facilitates literature searches, tool execution and Data Lakehouse queries.
-It also manages "reasoner traces," collecting detailed records of reasoning processes and engaging in rationale-driven refinement loops.
-This dual-layer feedback approach combines curiosity-driven interactions (reasoner traces) and formal benchmarking.
-The integrated agent coordination framework will employ a hybrid approach, combining curiosity-driven exploration and
-structured modular extensions via the Model Context Protocol (MCP).
+BERIL enables human scientists and AI agents to work together to plan, execute, synthesize, review, and share research. The human provides a research question; the agent produces a plan, executes analyses, and compiles a report with claims and caveats. The human reviews the evidence, and the resulting data products feed future work.
 
-As a pilot demonstration of BERIL, we will select genes, pathways,
-and microbial strain targets that support DOE BER biomanufacturing and bioproduct development objectives.
+BERIL is associated with [DOE BRIDGE](/project/doe-bridge/), a single access point for publicly available DOE biological data.
+
+You can [try BERIL](https://beril.kbase.us/) online.
+
+BERIL is funded by the Department of Energy's [Biological and Environmental Research](https://science.osti.gov/ber) program.
+
+## Publication
+
+Preprint: Cohoon J, Wood-Charlson EM, Poon S, ... Harris N, ... Miller MA, ... Reese J, ... Arkin A, Mungall C, Dehal P. Toward calibrated trust: What working scientists need from an AI co-scientist. Zenodo. 2026. https://doi.org/10.5281/zenodo.20595967

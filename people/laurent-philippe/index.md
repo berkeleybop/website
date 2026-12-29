@@ -1,7 +1,7 @@
 ---
 layout: people
 title: Laurent-Philippe Albou
-active: yes
+active: no
 position: Software Developer (affiliate)
 background: Doctor of Science (PhD) focused in Biomathematics, Bioinformatics, and Computational Biology from Université Louis Pasteur (Strasbourg I). 
 email: laurent.albou

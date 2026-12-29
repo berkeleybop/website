@@ -20,7 +20,7 @@ the webmaster at that domain.
 #### Finding us
 
 Depending on the day and scheduling, we may be at LBL Potter Street
-(most likely) or UC Berkeley (occasionally).
+or at the LBL main campus, in the Integrative Genomics Building (IGB).
 
 #### LBL Potter Street
 
@@ -33,22 +33,19 @@ Berkeley, CA 94710
 
 We are located in and around rooms 251A, 257, 258, and 258A.
 
-#### UC Berkeley
+#### LBL main campus: IGB building
 
-When on the UC Berkeley campus, we are currently located in Stanley
-Hall, room 381. The site is about ten minutes from highway 80 by car and
-ten minutes from the downtown Berkeley BART station by shuttle.
+The Integrative Genomics Building (IGB) is Building 91 on the main Berkeley Lab campus, in the hills above UC Berkeley.
 
-<a href="https://www.google.com/maps/place/Stanley+Hall/@37.8741442,-122.2571254,17z/data=!4m2!3m1!1s0x80857c249076fa5d:0xb202314bfe58c9f1">Google map</a>
+```
+Integrative Genomics Building (Building 91)
+1 Cyclotron Road
+Berkeley, CA 94720
+```
 
-Parking near campus can be difficult or impossible. There is parking
-available for guests on the LBNL campus up the hill from UC
-Berkeley. Please let us know ahead of time if you want to park there, so that someone in the group can make
-arrangements to make sure that you have a visitor's pass waiting at
-the main gate of LBL. We recommend LBL Lot E for BBOP visitors to
-Stanley Hall.
+The Lab's Blue Uphill shuttle runs from downtown Berkeley to the main campus.
 
-<a href="https://www.google.com/maps/place/Lot+E,+University+of+California,+Berkeley,+Berkeley,+CA+94720/@37.8761946,-122.2537364,17z/data=!3m1!4b1!4m2!3m1!1s0x80857c3cb3f1a0e5:0xda446c758911463e">Google map</a>
+Visits to the main campus need to be arranged in advance, and parking is very limited. Please let us know ahead of time if you are coming, so that someone in the group can arrange a visitor pass for you, and tell us if you will need parking. Bring the pass and a government-issued photo ID.
 
 #### Where to stay if you're visiting us
 

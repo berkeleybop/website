@@ -2,6 +2,7 @@
 layout: software
 title: SymbiOnt
 active: yes
+description: "Augments and merges ontologies using ontology mappings and knowledge graph embeddings."
 homepage: 
 source: https://github.com/matentzn/symbiont
 ---

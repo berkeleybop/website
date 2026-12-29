@@ -1,0 +1,9 @@
+{%- comment -%} The list of pages in one section, by title. include.section is the start of their address; include.active picks current (true) or past (false) ones. In a page's header, "list: no" leaves it out, and "also_in: /software/" adds it to a second section, and "not_in: /project/" leaves it out of that one section. {%- endcomment -%}
+{%- assign entries = site.pages | sort_natural: "title" -%}
+<ul class="{% if include.active %}boxes{% else %}plain cols past{% endif %}">
+{%- for p in entries -%}{%- if p.layout == "project" or p.layout == "software" -%}{%- if p.active == include.active and p.list != false and p.title != "TITLE" -%}
+{%- if p.url contains include.section or p.also_in contains include.section -%}{%- unless p.not_in contains include.section -%}
+<li><a href="{{ p.url }}">{{ p.title }}</a>{% if include.active %}<span>{{ p.description }}</span>{% endif %}</li>
+{%- endunless -%}{%- endif -%}
+{%- endif -%}{%- endif -%}{%- endfor -%}
+</ul>

@@ -1,7 +1,7 @@
 ---
 layout: software
 title: Phenopackets-API
-active: yes
+active: no
 homepage: http://phenopackets.org
 source: https://github.com/phenopackets/phenopacket-reference-implementation
 travis: 

@@ -2,12 +2,12 @@
 layout: software
 title: The Environment Ontology
 active: yes
+description: "A community ontology for the concise, controlled description of environments."
 homepage: http://environmentontology.org
 source: https://github.com/EnvironmentOntology/envo/
 logo: http://obofoundry.org/logos/envo.png
 travis: 
 docs:
-twitter: https://twitter.com/envoTweets
 ---
 
 EnvO is a community ontology for the concise, controlled description of environments.
