@@ -3,7 +3,6 @@ layout: project
 title: National Microbiome Data Collaborative
 description: "Enabling the microbiome research community to decode fundamental biological processes."
 active: no
-funded: "2019-2026"
 logo: https://avatars0.githubusercontent.com/u/53018205?s=200&v=4
 homepage: https://microbiomedata.org/
 github: https://github.com/microbiomedata

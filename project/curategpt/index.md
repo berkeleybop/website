@@ -4,8 +4,6 @@ title: CurateGPT
 description: "A tool that uses large language models to assist with biocuration."
 active: no
 home: no
-list: no
-also_in: /software/
 team: [harry-caufield, chris-mungall, nomi-harris, justin-reese, marcin-joachimiak]
 homepage: https://monarch-initiative.github.io/curategpt/
 github: https://github.com/monarch-initiative/curategpt

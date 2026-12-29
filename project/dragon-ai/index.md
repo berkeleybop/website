@@ -1,6 +1,8 @@
 ---
 layout: null
 title: DRAGON-AI
+active: no
+list: yes
 ---
 <!DOCTYPE html>
 <html lang="en">
