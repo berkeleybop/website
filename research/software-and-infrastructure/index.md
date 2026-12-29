@@ -3,6 +3,7 @@ layout: research
 title: Software and Infrastructure
 active: yes
 publications: 
+obsolete: yes
 ---
 
 We produce robust, modular software that is designed to be reused across multiple projects.

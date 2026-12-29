@@ -3,6 +3,7 @@ layout: research
 title: Ontologies
 active: yes
 publications: 
+obsolete: yes
 ---
 
 Ontologies are central to our work. We create tools to describe data

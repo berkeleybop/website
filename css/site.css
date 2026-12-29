@@ -103,3 +103,6 @@ figcaption { font-size: 0.875rem; color: var(--muted); margin-top: 0.4rem; }
   .tag { white-space: normal; }
 }
 @media print { .site-header nav, .site-footer { display: none; } }
+
+/* Banner on pages with "obsolete: yes" in their header */
+.obsolete { background: #fbeceb; border: 1px solid #d9a5a1; padding: 0.6rem 0.9rem; max-width: 44rem; }

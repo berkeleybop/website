@@ -7,4 +7,5 @@ homepage: https://phenoscape.org/
 source: 
 travis: 
 docs: 
+obsolete: yes
 ---

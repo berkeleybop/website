@@ -3,6 +3,7 @@ layout: research
 title: Phenomics
 active: yes
 publications: 
+obsolete: yes
 ---
 
 ## About

@@ -2,6 +2,7 @@
 layout: research
 title: Environments
 active: yes
+obsolete: yes
 ---
 
 ## About

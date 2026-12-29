@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% unless page.homepage == true %}{{ page.title | strip_html }} | {% endunless %}Berkeley Bioinformatics Open-source Projects</title>
+<title>{% if page.obsolete %}OBSOLETE: {% endif %}{% unless page.homepage == true %}{{ page.title | strip_html }} | {% endunless %}Berkeley Bioinformatics Open-source Projects</title>
 {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="/css/site.css">
@@ -24,7 +24,8 @@
   </div>
 </header>
 <main id="main" class="wrap">
-{{ content }}
+{% if page.obsolete %}<p class="obsolete"><strong>OBSOLETE</strong>: this page is no longer maintained.</p>
+{% endif %}{{ content }}
 </main>
 <footer class="site-footer">
   <div class="wrap">

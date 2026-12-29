@@ -9,6 +9,7 @@ image:
 linkedin: 
 github: 
 scholar: 
+obsolete: yes
 ---
 
 TITLE is ...
