@@ -13,7 +13,7 @@ Our group focuses on interoperable data, open science, applications of AI/ML app
 and the development, use, and integration of ontologies into biological data analysis.
 Chris Mungall and his team have led or co-led the development of widely used ontologies and standards, including [LinkML](/project/linkml/), [Mondo](/ontology/mondo/), [Uberon](/ontology/uberon/), and the [Biolink Model](/software/biolink-model/).
 Much of our current work combines large language models and agentic AI with ontologies and other structured knowledge, and tests these methods against established tools.
-We invite you to learn more about our projects, people, and [practices](/best_practice).
+We invite you to learn more about our [projects](/project/), [people](/people/), and [practices](/best_practice).
 
 <figure class="group"><a href="/people/"><picture><source media="(max-width: 46rem)" srcset="/images/bbop-group-tall.jpg" width="957" height="1716"><img src="/images/bbop-group-wide.jpg" width="2406" height="681" alt="Chris Mungall, Nomi Harris, Harry Caufield, Justin Reese, Sierra Moxon, Mark Miller, Sujay Patil, Seth Carbon, Patrick Kalita, and Marcin Joachimiak"></picture></a><figcaption>The BBOP group</figcaption></figure>
 
@@ -31,7 +31,13 @@ We invite you to learn more about our projects, people, and [practices](/best_pr
 <section>
 <h2>Recent papers</h2>
 {% capture pubs %}{% include_relative publications_selected.md %}{% endcapture -%}
-{%- include recent_papers.html count=12 -%}
+{%- include recent_papers.html count=6 -%}
+<h2>Highly cited papers</h2>
+<ul class="plain papers">
+{%- for p in site.data.highly_cited -%}
+<li><a href="{{ p.link }}">{{ p.title }}</a> <span class="muted">{{ p.source }}</span></li>
+{%- endfor -%}
+</ul>
 <p><a class="more" href="/publications_selected">See more publications</a></p>
 </section>
 </div>

@@ -1,0 +1,20 @@
+# "Highly cited papers" on the homepage, most-cited first.
+# Chosen from papers since late 2023 on the publications page, by OpenAlex citation counts on 2026-12-28.
+- title: "The Human Phenotype Ontology in 2024: phenotypes around the world"
+  source: Nucleic Acids Res. 2023.
+  link: https://doi.org/10.1093/nar/gkad1005
+- title: The Gene Ontology knowledgebase in 2026
+  source: Nucleic Acids Res. 2026.
+  link: https://doi.org/10.1093/nar/gkaf1292
+- title: "Structured Prompt Interrogation and Recursive Extraction of Semantics (SPIRES): a method for populating knowledge bases using zero-shot learning"
+  source: Bioinformatics. 2024.
+  link: https://doi.org/10.1093/bioinformatics/btae104
+- title: "The Monarch Initiative in 2024: an analytic platform integrating phenotypes, genes and diseases across species"
+  source: Nucleic Acids Res. 2023.
+  link: https://doi.org/10.1093/nar/gkad1082
+- title: Dynamic Retrieval Augmented Generation of ontologies using artificial intelligence (DRAGON-AI)
+  source: J Biomed Semantics. 2024.
+  link: https://doi.org/10.1186/s13326-024-00320-3
+- title: "Mondo: Integrating disease terminology across communities"
+  source: Genetics. 2025.
+  link: https://doi.org/10.1093/genetics/iyaf215
