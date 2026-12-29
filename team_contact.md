@@ -24,7 +24,7 @@ or at the LBL main campus, in the Integrative Genomics Building (IGB).
 
 #### LBL Potter Street
 
-Our location at 717 Potter Street, within the Environmental Genomics & Systems Biology (EBSG) department, is fairly easy to get to, near I-80. Car is the easiest method to get here, but the Potter Street shuttle from the Downtown Berkeley BART station is also a possibility, as well as bike. If you manage to get into the building without one of us, please sign in at the main desk first.
+Our location at 717 Potter Street, within the Environmental Genomics & Systems Biology (EGSB) department, is fairly easy to get to, near I-80. Car is the easiest method to get here, but the [Potter Street shuttle](https://commute.lbl.gov/service/shuttle-2/) from the Downtown Berkeley BART station is also a possibility, as well as bike. All visitors must be registered in advance, and must bring a Real ID.
 
 ```
 717 Potter Street
@@ -43,9 +43,9 @@ Integrative Genomics Building (Building 91)
 Berkeley, CA 94720
 ```
 
-The Lab's Blue Uphill shuttle runs from downtown Berkeley to the main campus.
+The Lab's [Blue Uphill shuttle](https://commute.lbl.gov/service/shuttle-2/) runs from downtown Berkeley to the main campus.
 
-Visits to the main campus need to be arranged in advance, and parking is very limited. Please let us know ahead of time if you are coming, so that someone in the group can arrange a visitor pass for you, and tell us if you will need parking. Bring the pass and a government-issued photo ID.
+Visits to the main campus need to be arranged in advance, and parking is very limited.
 
 #### Where to stay if you're visiting us
 

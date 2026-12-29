@@ -5,4 +5,4 @@
 - { title: Ontologies, url: /ontology/, section: /ontology/ }
 - { title: People, url: /people/, section: /people/ }
 - { title: Publications, url: /publications_selected, section: /publications }
-- { title: About, url: /team_contact, section: /team_contact }
+- { title: Contact, url: /team_contact, section: /team_contact }
