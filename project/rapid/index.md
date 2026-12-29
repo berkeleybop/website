@@ -4,7 +4,7 @@ title: RAPID
 description: "An ARPA-H program to speed the diagnosis of rare diseases with AI."
 active: yes
 funding: ARPA-H
-team: [chris-mungall, nomi-harris, seth-carbon]
+team: [chris-mungall, nomi-harris, seth-carbon, justin-reese]
 homepage: https://arpa-h.gov/explore-funding/programs/rapid
 ---
 
