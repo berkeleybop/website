@@ -1,11 +1,14 @@
 # "Highly cited papers" on the homepage, most-cited first.
-# Chosen from papers since late 2023 on the publications page, by OpenAlex citation counts on 2026-12-28.
-- title: "The Human Phenotype Ontology in 2024: phenotypes around the world"
-  source: Nucleic Acids Res. 2023.
-  link: https://doi.org/10.1093/nar/gkad1005
-- title: The Gene Ontology knowledgebase in 2026
-  source: Nucleic Acids Res. 2026.
-  link: https://doi.org/10.1093/nar/gkaf1292
+# Chosen by Nomi from papers since 2018 on the publications page, using OpenAlex citation counts on 2026-12-28.
+- title: "The Gene Ontology Resource: 20 years and still GOing strong"
+  source: Nucleic Acids Res. 2018.
+  link: https://doi.org/10.1093/nar/gky1055
+- title: The Human Phenotype Ontology in 2021
+  source: Nucleic Acids Res. 2021.
+  link: https://doi.org/10.1093/nar/gkaa1043
+- title: How many rare diseases are there?
+  source: Nat Rev Drug Discov. 2019.
+  link: https://doi.org/10.1038/d41573-019-00180-y
 - title: "Structured Prompt Interrogation and Recursive Extraction of Semantics (SPIRES): a method for populating knowledge bases using zero-shot learning"
   source: Bioinformatics. 2024.
   link: https://doi.org/10.1093/bioinformatics/btae104
